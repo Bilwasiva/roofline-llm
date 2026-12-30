@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use RooflineLLM in your MLSys research or GPU serving capacity planning, please cite it as below."
+title: "RooflineLLM: First-Principles GPU Roofline, KV-Cache, Speculative Decoding, and Disaggregated Serving Simulator"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "MIT"
+repository-code: "https://github.com/Bilwasiva/roofline-llm"
+url: "https://bilwasiva.github.io/projects/#spec=roofline-llm-oss"
+authors:
+  - family-names: "Basu Mallick"
+    given-names: "Bilwasiva"
+    affiliation: "The Ohio State University & Independent AI Systems Research"
+    email: "basumallick.2@osu.edu"

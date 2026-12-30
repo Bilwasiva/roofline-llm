@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roofline-llm"
+version = "1.0.0"
+description = "First-principles GPU roofline, KV-cache memory, speculative decoding (EAGLE) batch-crossover, NVLink TP, and disaggregated Prefill-Decode LLM inference simulator."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Bilwasiva Basu Mallick", email = "basumallick.2@osu.edu"}
+]
+keywords = ["llm-inference", "roofline-model", "kv-cache", "speculative-decoding", "gpu-performance", "tensor-parallelism", "disaggregated-serving", "mlsys"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Hardware",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://bilwasiva.github.io/projects/#spec=roofline-llm-oss"
+Repository = "https://github.com/Bilwasiva/roofline-llm"
+Issues = "https://github.com/Bilwasiva/roofline-llm/issues"
+
+[project.scripts]
+roofline-llm = "roofline_llm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
